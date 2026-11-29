@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Positive Reply Rate Calculator for Cold Email | The Prospecting Show</title>
+  <meta name="description" content="Calculate contact-level reply rate and positive reply rate for a cold email sequence. Compare contact and message denominators with a worked example.">
+  <link rel="canonical" href="https://www.prospectingshow.com/blog/positive-reply-rate-calculator/">
+  <meta property="og:title" content="Positive Reply Rate Calculator for Cold Email">
+  <meta property="og:description" content="Calculate contact-level reply rate and positive reply rate for a cold email sequence. Compare contact and message denominators with a worked example.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.prospectingshow.com/blog/positive-reply-rate-calculator/">
+  <link rel="stylesheet" href="/css/style.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Positive Reply Rate Calculator for Cold Email","url":"https://www.prospectingshow.com/blog/positive-reply-rate-calculator/","description":"Calculate contact-level reply rate and positive reply rate for a cold email sequence. Compare contact and message denominators with a worked example.","isAccessibleForFree":true,"applicationCategory":"BusinessApplication","operatingSystem":"Web browser"}</script>
+  <style>
+    #reply-form { display: grid; gap: 12px; max-width: 28rem; margin-block: 1rem; }
+    #reply-form label { display: grid; gap: 4px; }
+    #reply-form input, #reply-form button { min-height: 44px; font: inherit; padding: .45rem .65rem; }
+    #reply-result { display: block; margin-block: 1rem; font-weight: 650; }
+  </style>
+</head>
+<body>
+<nav class="nav">
+    <div class="nav-inner">
+        <a href="/" class="nav-brand"><span>The Prospecting Show</span></a>
+        <ul class="nav-links"><li><a href="/">Home</a></li><li><a href="/episodes/">Episodes</a></li><li><a href="/about/">About</a></li><li><a href="/host/">Host</a></li><li><a href="/guests/">Guests</a></li><li><a href="/blog/" class="active">Blog</a></li><li><a href="/contact/">Contact</a></li></ul>
+        <a href="/subscribe/" class="nav-cta">Subscribe</a>
+        <button class="mobile-toggle" aria-label="Menu">&#9776;</button>
+    </div>
+</nav>
+<main class="blog-detail">
+  <div class="container">
+    <a href="/blog/" class="back-link">&larr; Back to Blog</a>
+    <article>
+      <h1>Positive Reply Rate Calculator for Cold Email</h1>
+      <div class="blog-content">
+        <p>Positive reply rate measures how many people responded with interest out of everyone who received the sequence. Divide unique contacts with a qualifying positive reply by unique contacts who received at least one email, then multiply by 100.</p>
+        <h2>Calculate reply rates by contact</h2>
+        <p>Use counts from the same campaign and observation window. The starting values are an example. Calculations run in your browser.</p>
+        <form id="reply-form" novalidate>
+          <label>Contacts with at least one delivered email <input name="recipients" type="number" inputmode="numeric" min="1" step="1" value="400" required></label>
+          <label>Unique contacts with a human reply <input name="human" type="number" inputmode="numeric" min="0" step="1" value="24" required></label>
+          <label>Unique contacts with a positive reply <input name="positive" type="number" inputmode="numeric" min="0" step="1" value="10" required></label>
+          <button type="submit">Calculate rates</button>
+        </form>
+        <output id="reply-result" for="reply-form" aria-live="polite"></output>
+        <h2>Worked example with follow-ups</h2>
+        <p>A team delivers 1,050 messages to 400 unique people across three touches. Of those contacts, 24 reply with a human response and 10 express interest. The campaign has a 6% contact reply rate and a 2.5% positive reply rate. The share of responding people who were positive is 41.67%. Dividing the 10 people by 1,050 delivered messages gives 0.95% on a message-volume basis. Label that denominator before comparing it with another report.</p>
+        <h2>Decide what counts as positive</h2>
+        <ul>
+          <li>A meeting request or a clear request for relevant details can count as positive. Write down the qualifying rule before tagging.</li>
+          <li>A decline, unsubscribe or automatic away message receives its own classification. Count a referral separately unless your campaign explicitly treats an introduction as a positive outcome.</li>
+          <li>Count a person once in each rate even if they reply on two steps. A later qualifying response can move the person into the positive group within the chosen observation window.</li>
+        </ul>
+        <h2>Compare two sequences fairly</h2>
+        <p>Use a consistent follow-up window, such as 14 days from each contact’s first delivered message. Wait until both cohorts have had that much time to respond. Include contacts with at least one delivered message and exclude contacts whose entire sequence bounced. Record the raw counts next to each rate so a one-reply difference in a small cohort stays visible.</p>
+        <p>If your tool reports delivered messages instead of delivered contacts, export events and deduplicate contacts before comparing the result with this calculator. For an example of a message-based dashboard convention, see <a href="https://instantly.ai/blog/calculate-cold-email-reply-rate-metrics-pipeline/">Instantly’s reply-rate guide</a>.</p>
+        <p>Next, use the <a href="/blog/cold-email-formula-that-works-2026/">cold email structure guide</a> to choose one change to test, then keep the audience and follow-up window comparable.</p>
+      </div>
+    </article>
+  </div>
+</main>
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="/" class="nav-brand"><span>The Prospecting Show</span></a>
+                <p>Every week, Dr. Connor Robertson interviews entrepreneurs and business owners about how they built, scaled, and grew their businesses.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Show</h4>
+                <ul><li><a href="/episodes/">All Episodes</a></li><li><a href="/guests/">Guests</a></li><li><a href="/about/">About</a></li><li><a href="/host/">Meet the Host</a></li><li><a href="/blog/">Blog</a></li></ul>
+            </div>
+            <div class="footer-col">
+                <h4>Listen</h4>
+                <ul><li><a href="https://open.spotify.com/show/4VDPOlbe2RSSqukaSuYniX" target="_blank" rel="noopener">Spotify</a></li><li><a href="https://podcasts.apple.com/us/podcast/id1488353384" target="_blank" rel="noopener">Apple Podcasts</a></li><li><a href="https://www.youtube.com/@theprospectingshow" target="_blank" rel="noopener">YouTube</a></li></ul>
+            </div>
+            <div class="footer-col">
+                <h4>Connect</h4>
+                <ul><li><a href="https://drconnorrobertson.com" target="_blank" rel="noopener">Dr. Connor Robertson</a></li><li><a href="https://elixirconsultinggroup.com" target="_blank" rel="noopener">Elixir Consulting Group</a></li><li><a href="https://thepittsburghwire.com" target="_blank" rel="noopener">The Pittsburgh Wire</a></li><li><a href="/contact/">Contact Us</a></li></ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span>&copy; 2026 The Prospecting Show with Dr. Connor Robertson. All rights reserved.</span>
+            <span>Hosted by <a href="https://drconnorrobertson.com" target="_blank" rel="noopener">Dr. Connor Robertson</a></span>
+        </div>
+    </div>
+</footer>
+<script src="/js/main.js" defer></script>
+<script>const form = document.querySelector('#reply-form');
+const result = document.querySelector('#reply-result');
+function calculate() {
+  const recipients = form.elements.recipients.valueAsNumber;
+  const human = form.elements.human.valueAsNumber;
+  const positive = form.elements.positive.valueAsNumber;
+  if (![recipients, human, positive].every(Number.isSafeInteger) || recipients < 1 || positive < 0 || positive > human || human > recipients) {
+    result.textContent = 'Enter whole counts. Delivered contacts must be at least one. Positive responders cannot exceed human responders, and human responders cannot exceed delivered contacts.';
+    return;
+  }
+  const percent = value => (value / recipients).toLocaleString('en-US', {style:'percent', maximumFractionDigits:2});
+  result.textContent = 'Contact reply rate: ' + percent(human) + '. Positive reply rate: ' + percent(positive) + '. Share of human responders who were positive: ' + (human ? (positive / human).toLocaleString('en-US', {style:'percent', maximumFractionDigits:2}) : 'unavailable with zero replies') + '.';
+}
+form.addEventListener('submit', event => { event.preventDefault(); calculate(); });
+form.addEventListener('input', () => { result.textContent = ''; });
+calculate();</script>
+</body>
+</html>
